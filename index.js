@@ -1,6 +1,6 @@
 const ADMIN_ID = 5151757168; 
 const WEBHOOK_SECRET = "GarisOffer9231998"; 
-const RELAYER_USERNAME = "GarisOfferRelayer"; // ВЕРНУЛ ОБРАТНО
+const RELAYER_USERNAME = "Garis_999"; // ВЕРНУЛ ОБРАТНО
 
 export default {
   async fetch(request, env, ctx) {
